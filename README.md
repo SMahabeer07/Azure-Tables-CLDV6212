@@ -182,8 +182,8 @@ namespace AzureTableFunction
 ## Testing with Postman:
 - [GET] http://localhost:7071/api/GetProducts
 
-- To get all: http://localhost:7071/api/GetProducts?code={YOUR_FUNCTION_KEY}
-- Filtering: http://localhost:7071/api/GetProducts?code={YOUR_FUNCTION_KEY}&partition=Electronics
+- To get all: http://localhost:7071/api/GetProducts?
+- Filtering: http://localhost:7071/api/GetProducts?&partition=Electronics
 
 ## Deply to Azure (if you want):
 - In VS Code, right-click the project and select Deploy to Function App (or use the Azure CLI).
